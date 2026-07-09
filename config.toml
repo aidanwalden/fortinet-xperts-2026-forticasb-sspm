@@ -1,0 +1,16 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Fortinet Xperts 2026: FortiCASB-SSPM"
+theme = "hugo-theme-relearn"
+canonifyURLs = true
+
+[params]
+  description = "Fortinet Xperts 2026 FortiCASB-SSPM workshop"
+  author = "Fortinet Cloud CSE"
+  showVisitedLinks = false
+  disableSearch = false
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS", "JSON"]
+  page = ["HTML", "RSS", "JSON"]
